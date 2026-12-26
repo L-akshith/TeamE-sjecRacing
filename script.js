@@ -338,13 +338,13 @@ function openLightbox(type, src, caption) {
 function renderSponsors() {
   const container = document.getElementById('sponsorsContainer');
   container.innerHTML = SITE_DATA.sponsors.map(s => `
-    <div class="sponsor-card">
+    <${s.url ? 'a' : 'div'} class="sponsor-card" ${s.url ? `href="${s.url}" target="_blank" rel="noopener"` : ''}>
       ${s.logo
         ? `<img class="sponsor-logo-img" src="images/sponsors/${s.logo}" alt="${s.name}" loading="lazy">`
         : `<div class="sponsor-logo">${s.name}</div>`
       }
       <p>${s.description}</p>
-    </div>
+    </${s.url ? 'a' : 'div'}>
   `).join('');
 
   // Sponsor CTA

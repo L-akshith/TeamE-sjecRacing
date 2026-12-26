@@ -634,12 +634,12 @@ const SITE_DATA = {
   // ===== SPONSORS =====
   // logo: filename in images/sponsors/ (optional, shows text if empty)
   sponsors: [
-    { name: "SJEC", description: "St. Joseph Engineering College", logo: "sjec-full-logo.png" },
-    { name: "SAE", description: "SAE India", logo: "saeindia.png" },
-    { name: "BAJA", description: "BAJA SAE India", logo: "baja-logo-2017.png" },
-    { name: "SolidWorks", description: "SolidWorks", logo: "solidworks.jpg" },
-    { name: "ANSYS", description: "ANSYS Inc.", logo: "ansys.png" },
-    { name: "Infinity", description: "Infinity Fastener Solutions", logo: "infinity.png" },
+    { name: "SJEC", description: "St. Joseph Engineering College", logo: "sjec-full-logo.png", url: "https://sjec.ac.in" },
+    { name: "SAE", description: "SAE India", logo: "saeindia.png", url: "https://www.saeindia.org" },
+    { name: "BAJA", description: "BAJA SAE India", logo: "baja-logo-2017.png", url: "https://bajasaeindia.org" },
+    { name: "SolidWorks", description: "SolidWorks", logo: "solidworks.jpg", url: "https://www.solidworks.com" },
+    { name: "ANSYS", description: "ANSYS Inc.", logo: "ansys.png", url: "https://www.ansys.com" },
+    { name: "Infinity", description: "Infinity Fastener Solutions", logo: "Infinity.png", url: "https://www.infinityfastenersolutions.com/" },
   ],
 
   // ===== CONTACT =====
