@@ -1976,3 +1976,18 @@ footer p {
 .splash-title {
     text-transform: uppercase;
 }
+
+/* Faster splash */
+.splash-screen { transition-duration: .3s; }
+.splash-logo { animation-duration: .3s; }
+.splash-title, .splash-bar { animation-duration: .2s; animation-delay: 0s; }
+.splash-bar-fill { animation-duration: .5s; animation-delay: .05s; }
+
+.splash-bar-fill { animation-duration: 2.9s; animation-delay: .05s; }
+
+.splash-screen { transition-duration: .3s; }
+.splash-logo, .splash-title, .splash-bar { animation-duration: .2s; animation-delay: 0s; }
+.splash-bar-fill { animation-duration: .4s; animation-delay: 0s; }
+
+.splash-screen { transition-duration: .3s; }
+.splash-bar-fill { animation-duration: 1s; animation-delay: .1s; }

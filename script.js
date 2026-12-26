@@ -703,7 +703,7 @@ function initATV3DViewer() {
 }
 
 /* ===== SMOOTH REVEAL FOR HERO ===== */
-window.addEventListener('load', () => {
+window.addEventListener('DOMContentLoaded', () => {
   const splash = document.getElementById('splashScreen');
   setTimeout(() => {
     splash.classList.add('hide');
@@ -713,6 +713,6 @@ window.addEventListener('load', () => {
       });
       initTiltEffect();
             splash.remove();
-    }, 800);
-  }, 3400);
+    }, 300);
+  }, 1200);
 });
