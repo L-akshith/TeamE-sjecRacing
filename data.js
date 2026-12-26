@@ -109,6 +109,13 @@ const SITE_DATA = {
           image: "Nishanth.jpg",
           members: [],
         },
+        {
+          name: "Media",
+          hod: "Himansh",
+          image: "Himansh.png",
+          members: [],
+        },
+        
       ],
     },
      {
