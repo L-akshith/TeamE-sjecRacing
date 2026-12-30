@@ -1,0 +1,29 @@
+/* Gallery: show 9 first */
+.gallery-grid .gallery-item.more { display: none; }
+.view-more { display: block; margin: 24px auto 0; }
+
+/* Clearer card photos */
+.timeline-card-bg::after,
+.team-gen-card-bg::after {
+  background: linear-gradient(180deg, rgba(4,10,6,.62) 0%, rgba(4,10,6,.45) 25%, rgba(4,10,6,.93) 80%) !important;
+}
+.timeline-card-bg, .team-gen-card-bg { opacity: 1 !important; filter: none !important; }
+.team-gen-card .tech-tag { background: rgba(4,10,6,.85) !important; }
+
+/* Bigger sponsor logos on white tiles */
+.sponsors-grid { grid-template-columns: repeat(3, 1fr) !important; }
+.sponsor-card { background: #fff !important; }
+.sponsor-card p { color: #111 !important; }
+.sponsor-card .sponsor-logo { color: #0a7a34; }
+.sponsor-logo-img {
+  width: 100% !important; max-width: 220px !important;
+  height: 90px !important; max-height: 90px !important;
+  object-fit: contain;
+}
+
+/* Phone */
+@media (max-width: 768px) {
+  .scroll-indicator { display: none; }
+  .hero { padding-bottom: 90px !important; }
+  .sponsors-grid { grid-template-columns: 1fr 1fr !important; }
+}
