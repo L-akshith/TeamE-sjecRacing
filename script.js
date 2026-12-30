@@ -226,6 +226,7 @@ function renderGallery() {
   el.innerHTML = SITE_DATA.gallery.map(item => {
     item = { caption: '', ...item };
     const sizeClass = item.size === 'tall' ? 'gi-tall' : item.size === 'wide' ? 'gi-wide' : '';
+    let inner = '';
 
     if (item.src) {
       if (item.type === 'video') {
