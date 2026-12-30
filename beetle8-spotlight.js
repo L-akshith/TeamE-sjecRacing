@@ -111,7 +111,6 @@
               src="images/gallery/${s.src}"
               alt="Beetle 8.0 — ${s.label}"
               style="object-position: ${s.pos}"
-              loading="lazy"
             >
           `).join("")}
           <div class="b8-scan" aria-hidden="true"></div>
@@ -258,7 +257,7 @@
       });
     });
 
-    showcase.addEventListener("mouseenter", stopAuto);
+    
     showcase.addEventListener("mouseleave", () => {
       if (panel.classList.contains("open")) startAuto();
     });
