@@ -18,7 +18,7 @@
       return {
         index: 0,
         year: "2026-27",
-        captain: { name: "Prateek Moras", image: "Prateek Moras.png" },
+        captain: { name: "Pratheek Moras", image: "Prateek Moras.png" },
         viceCaptain: { name: "Lakshith", image: "Lakshith.jpg" },
         subsystems: ["Rollcage", "Suspension & Steering", "Braking", "E-Powertrain & DAQ", "M-Powertrain", "Media"],
         crewCount: 25,

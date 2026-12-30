@@ -34,7 +34,7 @@ const SITE_DATA = {
 
   // ===== STATS (shown in the stats bar) =====
   stats: [
-    { count: 7, label: "Seasons" },
+    { count: 8, label: "Seasons" },
     { count: 50, label: "Team Members" },
     { count: 12, label: "Competitions" },
     { count: 1, label: "AIR Best Rank" },
@@ -52,7 +52,7 @@ const SITE_DATA = {
      {
       name: "Beetle 8.0",
       year: "2026-27",
-      captain: { name: "Prateek Moras",image: "Prateek Moras.png" },
+      captain: { name: "Pratheek Moras",image: "Prateek Moras.png" },
       viceCaptain: { name: "Lakshith",image: "Lakshith.jpg" },
       subsystems: [
         {
@@ -67,7 +67,7 @@ const SITE_DATA = {
         },
         {
           name: "Suspension & Steering",
-          hod: "Prateek Moras",
+          hod: "Pratheek Moras",
           image: "Prateek Moras.png",
           members: [
             { name: "Anson Rodrigues", image: "Anson.png" },
@@ -122,7 +122,7 @@ const SITE_DATA = {
       name: "Beetle 7.0",
       year: "2025-26",
       captain: { name: "Dayal",image: "Dayal.jpeg" },
-      viceCaptain: { name: "Prateek Moras",image: "Prateek Moras.png" },
+      viceCaptain: { name: "Pratheek Moras",image: "Prateek Moras.png" },
       subsystems: [
         {
           name: "Rollcage",
@@ -541,7 +541,7 @@ const SITE_DATA = {
   achievements: [
     {
       year: "2026",
-      title: "SAE BAJA - Madya Pradesh",
+      title: "SAE BAJA - Madhya Pradesh",
       highlights: [
         "AIR 67"
       ],
@@ -558,7 +558,7 @@ const SITE_DATA = {
       title: "SAE BAJA - Hyderabad",
       highlights: [
         "Endurance AIR 9",
-        "Manuverability AIR 13",
+        "Maneuverability AIR 13",
         "Suspension & Traction AIR 12",
         "CAE Event AIR 13",
       ],
