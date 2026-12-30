@@ -1,3 +1,4 @@
+
 /* ===== RENDER DYNAMIC SECTIONS FROM data.js ===== */
 
 function getInitials(name) {
@@ -223,8 +224,8 @@ function renderAchievements() {
 function renderGallery() {
   const el = document.getElementById('galleryContainer');
   el.innerHTML = SITE_DATA.gallery.map(item => {
+    item = { caption: '', ...item };
     const sizeClass = item.size === 'tall' ? 'gi-tall' : item.size === 'wide' ? 'gi-wide' : '';
-    let inner = '';
 
     if (item.src) {
       if (item.type === 'video') {
