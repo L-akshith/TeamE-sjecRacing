@@ -759,3 +759,34 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Compact bottom-right pill on desktop */
+@media (min-width: 541px) {
+  .b8-toggle {
+    top: auto;
+    right: 24px;
+    bottom: 24px;
+    transform: none;
+    flex-direction: row;
+    gap: 10px;
+    padding: 11px 18px;
+    border-right: 1px solid rgba(0, 255, 102, 0.35);
+    border-radius: 999px;
+  }
+  .b8-toggle:hover {
+    padding-right: 18px;
+    transform: translateY(-2px);
+  }
+  .b8-toggle.is-hidden {
+    transform: translateY(150%);
+  }
+  .b8-toggle-label {
+    writing-mode: horizontal-tb;
+    transform: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+  .b8-toggle-chevron {
+    display: none;
+  }
+}
