@@ -628,10 +628,10 @@ const SITE_DATA = {
     { type:"image", src: "img9.jpeg" },
     { type:"image", src: "img10.jpeg",size: "tall" },
     { type:"image", src: "img11.jpeg",size: "tall" },
-    { type: "image", src: "img12.jpeg",  size: "normal" },
-    { type: "image", src: "img13.jpeg",  size: "normal" },
-    { type: "image", src: "img14.jpeg",  size: "normal" },
-    { type: "image", src: "img15.jpeg",  size: "normal" },
+    { type: "image", src: "img12.jpeg", caption: "Beetle 8.0 Reveal", size: "normal" },
+    { type: "image", src: "img13.jpeg", caption: "Beetle 8.0 Reveal", size: "normal" },
+    { type: "image", src: "img14.jpeg", caption: "Beetle 8.0 Reveal", size: "normal" },
+    { type: "image", src: "img15.jpeg", caption: "Beetle 8.0 Reveal", size: "normal" },
     
   ],
 
