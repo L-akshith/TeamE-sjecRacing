@@ -149,7 +149,7 @@
         <div class="b8-stats">
           <div class="b8-stat">
             <span class="b8-stat-val">E75</span>
-            <span class="b8-stat-lbl">Car No.</span>
+            <span class="b8-stat-lbl">Vehicle No.</span>
           </div>
           <div class="b8-stat">
             <span class="b8-stat-val">${info.crewCount}</span>
