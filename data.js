@@ -52,7 +52,7 @@ const SITE_DATA = {
      {
       name: "Beetle 8.0",
       year: "2026-27",
-      captain: { name: "Pratheek Moras",image: "Prateek Moras.png" },
+      captain: { name: "Pratheek Moras",image: "Pratheek Moras.png" },
       viceCaptain: { name: "Lakshith",image: "Lakshith.jpg" },
       subsystems: [
         {
@@ -68,7 +68,7 @@ const SITE_DATA = {
         {
           name: "Suspension & Steering",
           hod: "Pratheek Moras",
-          image: "Prateek Moras.png",
+          image: "Pratheek Moras.png",
           members: [
             { name: "Anson Rodrigues", image: "Anson.png" },
             { name: "Faustina Fernandis", image: "Faustina Fernandis.jpeg" },
@@ -122,7 +122,7 @@ const SITE_DATA = {
       name: "Beetle 7.0",
       year: "2025-26",
       captain: { name: "Dayal",image: "Dayal.jpeg" },
-      viceCaptain: { name: "Pratheek Moras",image: "Prateek Moras.png" },
+      viceCaptain: { name: "Pratheek Moras",image: "Pratheek Moras.png" },
       subsystems: [
         {
           name: "Rollcage",
@@ -140,7 +140,7 @@ const SITE_DATA = {
           members: [
             { name: "Anupam Pradeep", image: "Anupam Pradeep.jpeg" },
             { name: "Pranav R", image: "Pranav.jpg" },
-            { name: "Pratheek Moras", image: "Prateek Moras.png" },
+            { name: "Pratheek Moras", image: "Pratheek Moras.png" },
             { name: "Christina Fernandes", image: "Christina.jpeg" },
             { name: "Anson Rodrigues", image: "Anson.png" },
             { name: "Faustina Fernandis", image: "Faustina Fernandis.jpeg" },
@@ -206,7 +206,7 @@ const SITE_DATA = {
             { name: "Briden Springfield", image: "Briden.jpeg" },
             { name: "Christina Fernandes", image: "Christina.jpeg" },
             { name: "Pranav R", image: "Pranav.jpg" },
-            { name: "Pratheek Moras", image: "Prateek Moras.png" },
+            { name: "Pratheek Moras", image: "Pratheek Moras.png" },
           ],
         },
         {
