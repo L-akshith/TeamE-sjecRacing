@@ -223,7 +223,7 @@
       backdrop.classList.add("open");
       toggle.classList.add("is-hidden");
       toggle.setAttribute("aria-expanded", "true");
-      startAuto();
+      startAuto(); setTimeout(() => { if (timer && current === 0) { showSlide(1); startAuto(); } }, 1450);
       panel.querySelector(".b8-close").focus({ preventScroll: true });
     }
 
